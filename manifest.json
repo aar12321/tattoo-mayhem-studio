@@ -1,0 +1,37 @@
+{
+  "business": "Tattoo Mayhem Studio",
+  "vertical": "tattoo",
+  "category": "Tattoo studio",
+  "city": "Anaheim CA",
+  "slug": "tattoo-mayhem-studio",
+  "art_direction": "Charcoal + gold classic tattoo parlor",
+  "theme_key": "charcoal-gold",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#141210",
+    "paper": "#FAF7F2",
+    "accent": "#D4A017",
+    "secondary": "#8B1E3F"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(657) 247-9834",
+    "address": "9774 Katella Ave Ste 202, Anaheim CA 92804",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
